@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import numpy as np
 import matplotlib.pyplot as plt
 
@@ -351,7 +353,7 @@ def extended_kalman_filter(initial_state , measurments ,Sigma_p, Sigma_m ):
 def main():
 
     # Load observations # 1
-    observations = np.load ('Sheet07\data\data\observations.npy')
+    observations = np.load(Path(__file__).resolve().parent / "data" / "data" / "observations.npy")
 
  
     # TASK 1
